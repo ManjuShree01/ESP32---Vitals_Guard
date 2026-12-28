@@ -20,3 +20,19 @@ A distributed dual-ESP32 embedded monitoring system combining **biometric pulse 
                                    |
                        SoftAP: VitalsGuard-Hub
                           [http://192.168.4.1](http://192.168.4.1)
+## Live Output & Demo
+
+### Web Dashboard (`http://192.168.4.1`)
+![VitalsGuard Web Dashboard](images/dashboard.png)
+
+### Hardware Setup & Live OLED HUD
+| Full Dual-ESP32 Setup | Local OLED HUD |
+| :---: | :---: |
+| ![Dual-ESP32 Hardware Setup](images/hardware_setup.jpg) | ![OLED HUD Live Output](images/oled_hud.jpg) |
+
+### Verified Output Checklist
+- **ESP-NOW Telemetry Link:** Dashboard pill displays green `ESP-NOW: LIVE` with an incrementing packet counter (`PKT #`)
+- **10-Second Auto-Calibration:** Boot progress bar completes on the OLED and locks in resting baseline BPM and seating distance
+- **Sensor-Fusion States:** Transitions across `FOCUSED`, `SLOUCHING`, `STRESS`, `FATIGUE!`, `SENSOR OFF`, and `LINK LOST`
+- **Touchless Gesture Control:** Holding a hand `< 12 cm` from the HC-SR04 for ~1.6 s toggles mute or restarts calibration
+- **Session Logging:** Sample exported CSV available in [`sample_data/vitalsguard_telemetry.csv`](sample_data/vitalsguard_telemetry.csv)
