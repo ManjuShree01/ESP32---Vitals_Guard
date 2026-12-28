@@ -11,12 +11,9 @@ A distributed dual-ESP32 embedded monitoring system combining **biometric pulse 
 ## Live Output & Demo
 
 ### Web Dashboard (`http://192.168.4.1`)
-![VitalsGuard Web Dashboard](images/dashboard.png)
 
 ### Hardware Setup & Live OLED HUD
 | Full Dual-ESP32 Setup | Local OLED HUD |
-| :---: | :---: |
-| ![Dual-ESP32 Hardware Setup](images/hardware_setup.jpg) | ![OLED HUD Live Output](images/oled_hud.jpg) |
 
 ### Verified Output Checklist
 - **ESP-NOW Telemetry Link:** Dashboard pill displays green `ESP-NOW: LIVE` with an incrementing packet counter (`PKT #`)
